@@ -230,4 +230,3 @@ Ride-it-analysis/
 ├─ screenshots/                                  
 ├─ README.md                   
 ```
-
