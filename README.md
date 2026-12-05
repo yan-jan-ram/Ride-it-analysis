@@ -20,7 +20,7 @@ Help operations and product teams monitor driver engagement and operational heal
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 | Component | Usage |
 |------|---------|
 | Power BI Desktop | data model, DAX, visuals |
@@ -30,7 +30,7 @@ Help operations and product teams monitor driver engagement and operational heal
 
 ---
 
-## 🗂️ Data Model
+## Data Model
 
 The Power BI model uses **1-to-many relationships** with `show_id` as the key:
 ```
@@ -50,7 +50,7 @@ model-view
 > **Note:** The original CSVs (`rideit_drivers.csv`, `rideit_drivers_activity.csv`) are confidential and therefore not stored in this public repo. Instead, screenshots and metric definitions are provided.
 
 ---
-## 🔍 Key Insights & Findings
+## Key Insights & Findings
 ### 1. Driver Activity & Engagement
 
 - Active drivers drop significantly in April, followed by a strong recovery in May (≈ +47% MoM) — indicating seasonal, operational, or incentive-related effects.
@@ -223,7 +223,7 @@ IF (
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 ```
 Ride-it-analysis/
 ├─ Ride-it PBIX
